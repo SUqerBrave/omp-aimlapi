@@ -1,0 +1,29 @@
+{
+  "name": "omp-aimlapi",
+  "version": "0.1.0",
+  "description": "AIML API login and automatic model discovery extension for omp",
+  "license": "MIT",
+  "author": "SUqerBrave",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SUqerBrave/omp-aimlapi.git"
+  },
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "aimlapi",
+    "extension",
+    "provider",
+    "llm"
+  ],
+  "files": [
+    "AIML-models.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "omp": {
+    "extensions": [
+      "./AIML-models.ts"
+    ]
+  }
+}
